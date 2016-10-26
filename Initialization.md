@@ -1,0 +1,2 @@
+### Simple way
+### Advance way
